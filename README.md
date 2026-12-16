@@ -1,86 +1,95 @@
 # Thilina Sandakelum Wijesinghe
 
-**Software Technology Undergraduate | Software Development**
+**Software Technology Undergraduate · Aspiring Software Engineer**
 
-I'm studying for a B.Tech in Software Technology at the University of Vocational Technology (UoVT), Sri Lanka. I work on web applications, database-driven systems and small automation tools, and I'm particularly interested in software development and building practical solutions.
+I'm a B.Tech Software Technology undergraduate at the University of Vocational Technology (UoVT), Sri Lanka. Most of my development work has been around web applications, database-backed systems, REST APIs and practical tools. I enjoy figuring out how systems fit together and making them useful for the people who use them.
 
-I'm currently looking for an internship in **Software Development or Software Engineering**. I'm also open to software testing opportunities.
+I'm currently looking for an internship in **software development or software engineering**. I'm also open to software testing opportunities.
 
 [LinkedIn](https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/) · [Portfolio](https://tinyurl.com/thilina2003/) · [Email](mailto:thilinasandakelum2003@gmail.com)
 
 ---
 
-## Technical Skills
+## Technologies I Work With
 
-| Area | Technologies |
-|---|---|
-| **Programming** | Java, Python, PHP, C#, JavaScript, C, C++ |
-| **Web** | HTML5, CSS3, JavaScript, AJAX |
-| **Backend & APIs** | Spring Boot, PHP, REST APIs, Oracle REST Data Services (ORDS), Google Apps Script |
-| **Databases** | MySQL, PostgreSQL, Microsoft SQL Server, SQLite, Oracle APEX, PL/SQL |
-| **Testing** | Test case design, Postman (basic API testing), Selenium WebDriver (academic exposure) |
-| **Tools & Platforms** | Git, GitHub, VS Code, Visual Studio, WAMP, cPanel, Joomla, WordPress |
+- **Languages:** Java, Python, PHP, C#, JavaScript, C, C++, SQL
+- **Web:** HTML, CSS, JavaScript, AJAX
+- **Backend and APIs:** Spring Boot, PHP, REST APIs, Oracle REST Data Services (ORDS), Google Apps Script
+- **Databases:** MySQL, PostgreSQL, SQL Server, SQLite, Oracle APEX, PL/SQL
+- **Testing:** Test case design, Postman (basic API testing), Selenium WebDriver (academic exposure)
+- **Tools:** Git, GitHub, VS Code, Visual Studio, WAMP, cPanel
+- **CMS:** Joomla, WordPress
 
-## Selected Projects
+## Selected Work
 
 ### [VIZ Patch](https://github.com/Thilina200389/viz-patch)
-**HTML · CSS · JavaScript**
+*HTML · CSS · JavaScript*
 
-An independent browser-based utility for replacing embedded image resources in Avee Player `.viz` templates. Users can inspect template images, select replacements, preview changes and export an updated template. File processing takes place locally in the browser.
+An independent browser-based utility for replacing embedded images in Avee Player `.viz` templates. It reads template resources in the browser, lets users choose and preview replacements, and exports the updated template. Files are processed locally rather than uploaded to a server.
 
-### [Student Records App](https://github.com/Thilina200389/student-system-frontend) · [Backend API](https://github.com/Thilina200389/student-system-backend)
-**Java 17 · Spring Boot · Spring Data JPA · PostgreSQL · HTML · CSS · JavaScript**
+### [Student Records App](https://github.com/Thilina200389/student-system-frontend) · [Spring Boot API](https://github.com/Thilina200389/student-system-backend)
+*Java 17 · Spring Boot · Spring Data JPA · PostgreSQL · JavaScript*
 
-A small full-stack CRUD application for creating, viewing, updating and deleting student records. The frontend communicates with a Spring Boot REST API backed by PostgreSQL.
+A small full-stack CRUD application. The frontend sends requests to a Spring Boot REST API for creating, listing, updating and deleting student records, with PostgreSQL used for storage.
 
 ### [Theater Management System](https://github.com/Thilina200389/Theater-Management-System-PHP-OracleAPEX)
-**PHP · MVC · Oracle APEX · ORDS · JSON**
+*PHP · MVC · Oracle APEX · ORDS · JSON*
 
-A web-based system for managing movies, schedules, theaters, screens, users and bookings. The PHP application exchanges data with an Oracle APEX database through REST-enabled services.
+A web application covering movies, schedules, theaters, screens, users and bookings. The PHP application communicates with an Oracle APEX database through REST-enabled ORDS services.
 
-### [CTMS PRO V3 - Cricket Tournament Management System](https://github.com/Thilina200389/Cricket-Tournament-Management-System-PHP)
-**PHP · MySQL · AJAX · JSON**
+### [CTMS PRO V3 – Cricket Tournament Management System](https://github.com/Thilina200389/Cricket-Tournament-Management-System-PHP)
+*PHP · MySQL · AJAX · JSON*
 
-A cricket tournament application with an admin console, match simulation, live-style scoreboard and match history. It includes automated match logic and DLS target adjustments for simulated rain interruptions.
+A cricket tournament system with an admin console, match simulation, scoreboard and match history. It includes automated match progression and DLS target adjustments for simulated rain interruptions.
 
-### Zedge Manager *(in progress)*
-**Python · PySide6 · SQLite**
+### [Restaurant Management System](https://github.com/Thilina200389/Restaurant-Management-System-CSharp)
+*C# · Windows Forms · SQL Server*
 
-A Windows desktop application for organising Zedge artwork records, images, prompts and external IDs. It also imports royalty CSV statements, matches entries to artwork and tracks monthly earnings and performance.
+A group-developed desktop application with separate administrator and cashier workflows. Features include user access, product and customer management, order processing and database-backed records.
+
+### [Restaurant Reservation System](https://github.com/Thilina200389/restaurant-reservation-system)
+*PHP · MySQL · MVC*
+
+A web application for staff to manage restaurant tables and reservations. It includes reservation search and cancellation, table-capacity validation and double-booking prevention.
 
 ### [YouTube Gemini AutoReply Bot](https://github.com/Thilina200389/YouTube-Gemini-AutoReply-Bot)
-**Google Apps Script · Gemini API · YouTube Data API**
+*Google Apps Script · Gemini API · YouTube Data API*
 
-An automation project that finds unanswered YouTube comments and generates context-aware replies. It includes language-aware handling for Sinhala, English and Singlish, along with checks to avoid duplicate replies.
+An automation project that checks for unanswered YouTube comments and generates context-aware replies. It handles Sinhala, English and Singlish comments and checks for existing replies before posting.
+
+### Zedge Manager *(in development)*
+*Python · PySide6 · SQLite*
+
+A Windows desktop tool I'm building to organise Zedge artwork records, images, prompts and external IDs. Planned and implemented features include royalty CSV imports, artwork matching, monthly statement history and earnings analytics.
 
 ### Smart Greenhouse Monitoring and Control *(academic group project)*
-**Java**
+*Java*
 
-A greenhouse simulation using temperature, humidity and soil-moisture readings to control actuators. My work included sensor-fault scenarios, recovery behaviour and safe-state handling.
+A simulation of temperature, humidity and soil-moisture monitoring with automated actuator control. The work included sensor fault scenarios, recovery behaviour and safe-state handling.
 
 ---
 
-## Experience & Collaboration
+## Experience
 
-**IT Technician Trainee — Reliance Web Solutions (Pvt) Ltd**  
-*January 2025 – April 2025*
+**IT Technician Trainee · Reliance Web Solutions (Pvt) Ltd**  
+*January – April 2025*
 
-- Assisted with Joomla website development, updates and customization.
-- Worked on website configuration, content and responsive layout adjustments.
-- Helped with hosting support, backups, restoration and troubleshooting through cPanel.
+- Assisted with Joomla website development, page updates and CMS customization.
+- Worked on content, navigation and responsive layout changes.
+- Helped with cPanel hosting tasks, backups, restoration and troubleshooting.
 - Contributed to website work involving Techlink.lk and Sahaya.lk.
 
-**Avee Player — Content Collaboration & Android Beta Testing**  
-*September 2025 – November 2026*
+**Avee Player · Content Collaboration and Android Beta Testing**  
+*September 2025 – Present*
 
 - Created audio visualizer templates and tutorial content, and researched content for social media.
-- Tested Android beta builds, reviewing audio synchronization, visual and layout issues, template saving and loading, and export behaviour across devices.
-- Shared observations and suggestions with the Avee Player team to help improve the user experience.
+- Tested Android beta builds, checking audio playback and synchronization, template saving and loading, export behaviour, layout issues and device-specific problems.
+- Shared bug reports and suggestions with the Avee Player team.
 
-**Thilii Music — Independent Digital Content Creator**  
+**Thilii Music · Independent Digital Content Creator**  
 *2021 – Present*
 
-Create and manage digital content projects, plan content for online platforms and coordinate creator collaborations. This work has also given me experience in communicating with audiences and reviewing content performance.
+I run an independent digital content brand focused on audio visualizers and music-related content. The work involves content planning, video production, platform management and creator collaborations.
 
 ---
 
@@ -99,9 +108,9 @@ University of Vocational Technology (UoVT) · 2024 – Present
 
 ---
 
-## Connect
+## Find Me
 
-- **LinkedIn:** [linkedin.com/in/thilina-sandakelum-wijesinghe](https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/)
-- **Portfolio:** [thilina2003](https://tinyurl.com/thilina2003/)
-- **GitHub:** [github.com/Thilina200389](https://github.com/Thilina200389)
-- **Email:** [thilinasandakelum2003@gmail.com](mailto:thilinasandakelum2003@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/)
+- [Portfolio](https://tinyurl.com/thilina2003/)
+- [GitHub](https://github.com/Thilina200389)
+- [Email](mailto:thilinasandakelum2003@gmail.com)
