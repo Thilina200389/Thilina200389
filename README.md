@@ -1,6 +1,7 @@
-<!-- Profile README for github.com/Thilina200389 -->
+<!-- GitHub profile README -->
+
 <p align="center">
-  <img src="https://github.com/Thilina200389.png" width="112" alt="Thilina Sandakelum's GitHub profile picture">
+  <img src="https://github.com/Thilina200389.png" width="108" alt="Thilina Sandakelum">
 </p>
 
 <h1 align="center">Thilina Sandakelum Wijesinghe</h1>
@@ -10,95 +11,84 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://tinyurl.com/thilina2003/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-222222?logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="mailto:thilinasandakelum2003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email">
-  </a>
+  <a href="https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://tinyurl.com/thilina2003/"><img src="https://img.shields.io/badge/Portfolio-Website-333333?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:thilinasandakelum2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I'm a B.Tech Software Technology undergraduate at the University of Vocational Technology (UoVT), Sri Lanka. I build web applications, database-backed systems and small automation tools. My main interests are software development, backend systems and building practical applications.
+I'm a B.Tech Software Technology undergraduate at the University of Vocational Technology (UoVT), Sri Lanka. I work on web applications, database-driven systems and automation tools. I enjoy understanding how applications work behind the interface and building practical features that solve real problems.
 
 I'm currently looking for an internship in **Software Development or Software Engineering**. I'm also open to relevant software testing opportunities.
 
 ## Technologies
 
-<p><strong>Programming languages</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,php,cs,js,c,cpp" alt="Java, Python, PHP, C sharp, JavaScript, C and C++" height="42">
-</p>
+- **Programming languages:** Java, Python, PHP, C#, JavaScript, C, C++, SQL
+- **Web development:** HTML, CSS, JavaScript, AJAX
+- **Backend and APIs:** Spring Boot, PHP, REST APIs, Oracle REST Data Services (ORDS), Google Apps Script
+- **Databases:** MySQL, PostgreSQL, Microsoft SQL Server, SQLite, Oracle APEX, PL/SQL
+- **Testing:** Test case design, Postman (basic API testing), Selenium WebDriver (academic exposure)
+- **Tools:** Git, GitHub, Visual Studio Code, Visual Studio, WAMP, cPanel
+- **CMS:** Joomla, WordPress
 
-<p><strong>Web and backend</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,spring" alt="HTML, CSS, JavaScript and Spring Boot" height="42">
-</p>
-
-<p><strong>Databases</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="MySQL, PostgreSQL and SQLite" height="42">
-</p>
-
-<p><strong>Tools</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" alt="Git, GitHub, Visual Studio Code and Visual Studio" height="42">
-</p>
-
-Other tools and platforms: Oracle APEX, PL/SQL, REST APIs, Google Apps Script, Joomla, WordPress, WAMP and cPanel.
-
-## Selected Projects
+## Projects
 
 ### [VIZ Patch](https://github.com/Thilina200389/viz-patch)
+
 <p>
-  <a href="https://thilina200389.github.io/viz-patch/">
-    <img align="right" src="https://raw.githubusercontent.com/Thilina200389/viz-patch/main/app-icon.png" width="78" alt="VIZ Patch app icon">
-  </a>
-  <strong>HTML, CSS and JavaScript</strong><br>
-  An independent browser-based tool for replacing embedded images in Avee Player <code>.viz</code> templates. It lets users inspect image resources, choose replacements, preview changes and export an updated template. Files are processed locally in the browser.
+  <img align="right" src="https://raw.githubusercontent.com/Thilina200389/viz-patch/main/app-icon.png" width="104" alt="VIZ Patch app icon">
+  <strong>HTML, CSS, JavaScript</strong><br>
+  An independent browser-based utility for replacing embedded image resources in Avee Player <code>.viz</code> templates. It lets users inspect template images, choose replacements, preview changes and export an updated template. Files are processed locally in the browser.
 </p>
+<p><a href="https://thilina200389.github.io/viz-patch/">Open VIZ Patch</a></p>
+<br clear="right">
 
-### [Student Records App](https://github.com/Thilina200389/student-system-frontend) | [Spring Boot API](https://github.com/Thilina200389/student-system-backend)
-**Java 17, Spring Boot, Spring Data JPA, PostgreSQL and JavaScript**
+### [CTMS PRO V3 - Cricket Tournament Management System](https://github.com/Thilina200389/Cricket-Tournament-Management-System-PHP)
 
-A small full-stack CRUD application. The frontend communicates with a Spring Boot REST API to create, view, update and delete student records stored in PostgreSQL.
+<p>
+  <img align="right" src="https://raw.githubusercontent.com/Thilina200389/Cricket-Tournament-Management-System-PHP/main/screenshots/live_scoreboard.png" width="190" alt="CTMS PRO V3 live scoreboard">
+  <strong>PHP, MySQL, AJAX, JSON</strong><br>
+  A cricket tournament management system with an admin console, match simulation, live scoreboard and match history. It includes automated match progression, ball-by-ball updates and DLS target adjustments for simulated rain interruptions.
+</p>
+<br clear="right">
 
 ### [Theater Management System](https://github.com/Thilina200389/Theater-Management-System-PHP-OracleAPEX)
-**PHP, MVC, Oracle APEX, ORDS and JSON**
 
-A web application for managing movies, schedules, theaters, screens, users and bookings. The PHP application communicates with an Oracle APEX database through REST-enabled services.
+<p>
+  <img align="right" src="https://raw.githubusercontent.com/Thilina200389/Theater-Management-System-PHP-OracleAPEX/main/screenshots/admin_dashboard.png" width="190" alt="Theater Management System admin dashboard">
+  <strong>PHP, MVC, Oracle APEX, ORDS, JSON</strong><br>
+  A web application for managing movies, schedules, theaters, screens, users and bookings. The PHP application communicates with an Oracle APEX database through REST-enabled services.
+</p>
+<br clear="right">
 
-### [CTMS PRO V3](https://github.com/Thilina200389/Cricket-Tournament-Management-System-PHP)
-**PHP, MySQL, AJAX and JSON**
+### [Sales Performance Evaluation System](https://github.com/Thilina200389/Sales-Performance-Evaluation-System-PHP)
 
-A cricket tournament management system with an admin console, match simulation, scoreboard and match history. It includes automated match progression and DLS target adjustments for simulated rain interruptions.
+<p>
+  <img align="right" src="https://raw.githubusercontent.com/Thilina200389/Sales-Performance-Evaluation-System-PHP/main/screenshots/manager_dashboard.png" width="190" alt="Sales Performance Evaluation System dashboard">
+  <strong>PHP, MySQL, AJAX, JavaScript</strong><br>
+  A role-based system for monitoring sales team performance. It provides separate dashboards for managers, supervisors, team leaders, agents, advisors and cashiers, with tools for tracking recruitment, policy and premium collection targets.
+</p>
+<br clear="right">
 
 ### [Restaurant Management System](https://github.com/Thilina200389/Restaurant-Management-System-CSharp)
-**C#, Windows Forms and SQL Server**
 
-A group project with separate administrator and cashier workflows. Features include user management, product management, customer records and order processing.
-
-### [Restaurant Reservation System](https://github.com/Thilina200389/restaurant-reservation-system)
-**PHP, MySQL and MVC**
-
-A web application for managing restaurant tables and reservations. It includes reservation search and cancellation, table-capacity validation and double-booking prevention.
+<p>
+  <img align="right" src="https://raw.githubusercontent.com/Thilina200389/Restaurant-Management-System-CSharp/main/screenshots/admin_dashboard.png" width="190" alt="Restaurant Management System admin dashboard">
+  <strong>C#, Windows Forms, SQL Server</strong><br>
+  A group-developed desktop application with separate administrator and cashier workflows. It includes user management, product management, customer records and order processing backed by SQL Server.
+</p>
+<br clear="right">
 
 ### [YouTube Gemini AutoReply Bot](https://github.com/Thilina200389/YouTube-Gemini-AutoReply-Bot)
-**Google Apps Script, Gemini API and YouTube Data API**
 
-An automation project that finds unanswered YouTube comments and generates context-aware replies. It supports Sinhala, English and Singlish, and checks for existing replies before posting.
+**Google Apps Script, Gemini API, YouTube Data API**
 
-## Current and Academic Work
+An automation project that checks for unanswered YouTube comments and generates context-aware replies. It includes language-aware handling for Sinhala, English and Singlish, plus checks to avoid duplicate replies.
 
-**Zedge Manager | Python, PySide6 and SQLite**
+### Zedge Manager (in development)
 
-A Windows desktop application in development for organising Zedge artwork records, images, prompts and external IDs. It includes royalty CSV imports, artwork matching, monthly statement history and earnings analytics.
+**Python, PySide6, SQLite**
 
-**Smart Greenhouse Monitoring and Control | Java**
-
-A university group project simulating temperature, humidity and soil-moisture monitoring with automated actuator control. My contribution included sensor fault scenarios, recovery behaviour and safe-state handling.
+A Windows desktop application I'm developing to organise Zedge artwork records, images, prompts and external IDs. It includes royalty CSV imports, artwork matching, monthly statement history and an analytics dashboard for earnings and artwork performance.
 
 ## Experience
 
@@ -106,15 +96,15 @@ A university group project simulating temperature, humidity and soil-moisture mo
 *January 2025 to April 2025*
 
 - Assisted with Joomla website development, page updates and CMS customization.
-- Worked on content, navigation and responsive layout adjustments.
+- Worked on website content, navigation and responsive layout adjustments.
 - Helped with cPanel hosting tasks, backups, restoration and troubleshooting.
 - Contributed to website work involving Techlink.lk and Sahaya.lk.
 
 **Avee Player | Content Collaboration and Android Beta Testing**  
-*September 2025 to Present*
+*September 2025 to November 2026*
 
 - Created audio visualizer templates and tutorial content, and researched content for social media.
-- Tested Android beta builds, reviewing audio playback and synchronization, template saving and loading, export behaviour, layout issues and device-specific problems.
+- Tested Android beta builds, reviewing audio synchronization, visual and layout issues, template saving and loading, and export behaviour across devices.
 - Shared bug reports and suggestions with the Avee Player team.
 
 **Thilii Music | Independent Digital Content Creator**  
@@ -138,8 +128,8 @@ University of Vocational Technology (UoVT) | 2024 to Present
 ---
 
 <p align="center">
-  <a href="https://github.com/Thilina200389">GitHub</a>
-  | <a href="https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/">LinkedIn</a>
-  | <a href="https://tinyurl.com/thilina2003/">Portfolio</a>
-  | <a href="mailto:thilinasandakelum2003@gmail.com">Email</a>
+  <a href="https://github.com/Thilina200389">GitHub</a> |
+  <a href="https://www.linkedin.com/in/thilina-sandakelum-wijesinghe/">LinkedIn</a> |
+  <a href="https://tinyurl.com/thilina2003/">Portfolio</a> |
+  <a href="mailto:thilinasandakelum2003@gmail.com">Email</a>
 </p>
