@@ -1,8 +1,9 @@
 <!-- GitHub profile README -->
-
+<!--
 <p align="center">
   <img src="https://github.com/Thilina200389.png" width="108" alt="Thilina Sandakelum">
 </p>
+-->
 
 <h1 align="center">Thilina Sandakelum Wijesinghe</h1>
 
